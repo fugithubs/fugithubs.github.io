@@ -1439,7 +1439,7 @@ input::placeholder {
   z-index: -999;
   width: 100%;
   height: 100%;
-  background: https://cdn.jsdelivr.net/gh/fugithubs/blogimage@master/202307211705545.jpg;
+  background: url(/img/starry-mountain.jpg);
   background-attachment: local;
   background-position: center;
   background-size: cover;
