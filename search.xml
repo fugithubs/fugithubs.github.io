@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  <entry>
+    <title>MarkDown语法</title>
+    <url>/2023/07/31/markdown-base/</url>
+    <content><![CDATA[<h1 id="标题"><a href="#标题" class="headerlink" title="标题"></a>标题</h1><p>在Markdown中，可以使用 <code>#</code> 符号表示标题，一级标题使用一个 <code>#</code> 符号，二级标题使用两个 <code>#</code> 符号，依次类推，最多支持六级标题</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line"># 我是一级标题</span><br><span class="line">## 我是二级标题</span><br><span class="line">### 我是三级标题</span><br><span class="line">#### 我是四级标题</span><br><span class="line">##### 我是五级标题</span><br><span class="line">###### 我是六级标题</span><br></pre></td></tr></table></figure>
+<p>效果如下：</p>
+<h1 id="我是一级标题"><a href="#我是一级标题" class="headerlink" title="我是一级标题"></a>我是一级标题</h1><h2 id="我是二级标题"><a href="#我是二级标题" class="headerlink" title="我是二级标题"></a>我是二级标题</h2><h3 id="我是三级标题"><a href="#我是三级标题" class="headerlink" title="我是三级标题"></a>我是三级标题</h3><h4 id="我是四级标题"><a href="#我是四级标题" class="headerlink" title="我是四级标题"></a>我是四级标题</h4><h5 id="我是五级标题"><a href="#我是五级标题" class="headerlink" title="我是五级标题"></a>我是五级标题</h5><h6 id="我是六级标题"><a href="#我是六级标题" class="headerlink" title="我是六级标题"></a>我是六级标题</h6><h1 id="文本"><a href="#文本" class="headerlink" title="文本"></a>文本</h1><p>格式化效果：<br><strong>加粗</strong>：使用 <code>**</code>将文本包围，例如 <code>**加粗**</code><br><em>斜体</em>：使用<code>*</code>将文本包围，例如<code>*斜体*</code><br><em><strong>黑体加斜体</strong></em>：使用<code>***</code>将文本包围，例如<code>***黑体加斜体***</code><br><del>删除线</del>：使用<code>~~</code>将文本包围，例如<code>~~删除线~~</code><br><code>代码</code>：使用 &#96;&#96; 将文本包围，例如 <code>代码</code></p>
+<h1 id="分割线"><a href="#分割线" class="headerlink" title="分割线"></a>分割线</h1><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">第一种：---</span><br><span class="line">第二种：***</span><br></pre></td></tr></table></figure>
+<p>显示效果：</p>
+<p>第一种</p>
+<hr>
+<p>第二种</p>
+<hr>
+<h1 id="无序列表"><a href="#无序列表" class="headerlink" title="无序列表"></a>无序列表</h1><p>使用<code>-</code> 或 <code>*</code> 符号表示无序列表，语法：-（或者*）+空格+列表内容</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">- 无序列表1</span><br><span class="line">- 无序列表3</span><br><span class="line">- 无序列表2</span><br><span class="line">* 星星无序1</span><br><span class="line">* 星星无序2</span><br><span class="line">* 星星无序3</span><br></pre></td></tr></table></figure>
+<p>效果：</p>
+<ul>
+<li>无序列表1</li>
+<li>无序列表3</li>
+<li>无序列表2</li>
+</ul>
+<ul>
+<li>星星无序1</li>
+<li>星星无序2</li>
+<li>星星无序3</li>
+</ul>
+<h1 id="有序列表"><a href="#有序列表" class="headerlink" title="有序列表"></a>有序列表</h1><p>使用数字表示有序列表，语法：数字+.+空格+列表内容</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">1. 有序1</span><br><span class="line">2. 有序2</span><br><span class="line">3. 有序3</span><br></pre></td></tr></table></figure>
+<p>效果：</p>
+<ol>
+<li>有序1</li>
+<li>有序2</li>
+<li>有序3</li>
+</ol>
+<h1 id="链接和图片"><a href="#链接和图片" class="headerlink" title="链接和图片"></a>链接和图片</h1><h2 id="链接"><a href="#链接" class="headerlink" title="链接"></a>链接</h2><p>使用<code>[链接文字](链接地址)</code>的格式表示链接，例如：<br><a href="https://www.baidu.com/">百度一下</a></p>
+<h2 id="图片"><a href="#图片" class="headerlink" title="图片"></a>图片</h2><p>使用<code>![图片描述](图片链接地址)</code>的格式表示图片，例如：<br><img src="https://cdn.jsdelivr.net/gh/fugithubs/blogimage@master/202307211048811.jpg" alt="博客背景图"></p>
+<h1 id="代码块"><a href="#代码块" class="headerlink" title="代码块"></a>代码块</h1><p>使用三个&#96;符号将一段代码包围，例如：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">这里是一段代码块</span><br></pre></td></tr></table></figure>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment">* 单个ftp文件下载到本地</span></span><br><span class="line"><span class="comment">*</span></span><br><span class="line"><span class="comment">* <span class="doctag">@param</span> ftpAddress</span></span><br><span class="line"><span class="comment">* <span class="doctag">@return</span></span></span><br><span class="line"><span class="comment">*/</span></span><br><span class="line"><span class="keyword">private</span> String <span class="title function_">downloadToLocal</span><span class="params">(String ftpAddress)</span> &#123;</span><br><span class="line"></span><br><span class="line"><span class="keyword">return</span> <span class="literal">null</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<h1 id="表格"><a href="#表格" class="headerlink" title="表格"></a>表格</h1><p>使用<code>|</code>和<code>-</code>符号表示表格，第一行是表头，第二行是表格分割线，之后的行是表格内容，例如：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">| 姓名 | 年龄 | 性别 |</span><br><span class="line">| --- | --- | --- |</span><br><span class="line">| 张三 | 25 | 男 |</span><br><span class="line">| 李四 | 21 | 女 |</span><br></pre></td></tr></table></figure>
+<p>效果：</p>
+<table>
+<thead>
+<tr>
+<th>姓名</th>
+<th>年龄</th>
+<th>性别</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>张三</td>
+<td>25</td>
+<td>男</td>
+</tr>
+<tr>
+<td>李四</td>
+<td>21</td>
+<td>女</td>
+</tr>
+<tr>
+<td>在表格中可以添加对齐方式，例如：</td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">| 姓名 | 年龄 | 性别 |</span><br><span class="line">| :--- | :---: | ---: |</span><br><span class="line">| 张三 | 25 | 男 |</span><br><span class="line">| 李四 | 21 | 女 |</span><br></pre></td></tr></table></figure>
+<p>其中<code>:</code>表示对齐方式，<code>---</code>表示分割线。<code>:</code>在左边表示左对齐，<code>:</code>在右边表示右对齐，<code>:</code>在两边表示居中对齐。<br>效果：</p>
+<table>
+<thead>
+<tr>
+<th align="left">姓名</th>
+<th align="center">年龄</th>
+<th align="right">性别</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">张三</td>
+<td align="center">25</td>
+<td align="right">男</td>
+</tr>
+<tr>
+<td align="left">李四</td>
+<td align="center">21</td>
+<td align="right">女</td>
+</tr>
+</tbody></table>
+<h1 id="清单框"><a href="#清单框" class="headerlink" title="清单框"></a>清单框</h1><p>使用<code>- []</code>表示一个未完成的清单框，使用<code>- [x]</code>表示一个已完成的清单框。<br>例如：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">- [ ] 未完成的清单框</span><br><span class="line">- [x] 已完成的清单框</span><br></pre></td></tr></table></figure>
+<p>效果：</p>
+<ul>
+<li><input disabled="" type="checkbox"> 未完成的清单框</li>
+<li><input checked="" disabled="" type="checkbox"> 已完成的清单框<br>清单框还可以嵌套，例如：<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">- [ ] 未完成的清单框</span><br><span class="line">    - [ ] 嵌套的未完成的清单框</span><br><span class="line">    - [x] 嵌套的已完成的清单框 </span><br><span class="line">- [x] 已完成的清单框</span><br></pre></td></tr></table></figure>
+效果：</li>
+<li><input disabled="" type="checkbox"> 未完成的清单框<ul>
+<li><input disabled="" type="checkbox"> 嵌套的未完成的清单框</li>
+<li><input checked="" disabled="" type="checkbox"> 嵌套的已完成的清单框</li>
+</ul>
+</li>
+<li><input checked="" disabled="" type="checkbox"> 已完成的清单框</li>
+</ul>
+]]></content>
+      <categories>
+        <category>MarkDown</category>
+      </categories>
+      <tags>
+        <tag>MarkDown教程</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>SpringBoot常见注解合集</title>
+    <url>/2026/12/01/springboot-common-annotations/</url>
+    <content><![CDATA[<h2 id="一、SpringBoot-核心注解"><a href="#一、SpringBoot-核心注解" class="headerlink" title="一、SpringBoot 核心注解"></a>一、SpringBoot 核心注解</h2><h3 id="1-SpringBootApplication"><a href="#1-SpringBootApplication" class="headerlink" title="1. @SpringBootApplication"></a>1. @SpringBootApplication</h3><p><strong>作用</strong>：SpringBoot 项目的<strong>入口注解</strong>，必须放在启动类上。<strong>本质</strong>：三合一复合注解</p>
+<ul>
+<li>@Configuration: 标识一个类作为配置类，类似于 Spring XML 配置文件。</li>
+<li>@EnableAutoConfiguration: 启用 Spring Boot 的自动配置机制，根据项目中的依赖和应用上下文自动配置 Spring 应用程序。</li>
+<li>@ComponentScan: 自动扫描指定包及其子包中的 Spring 组件。</li>
+</ul>
+<p><strong>一句话</strong>：告诉 SpringBoot：<strong>从这里开始启动，自动配置，自动扫包</strong>。</p>
+<hr>
+<h3 id="2-EnableAutoConfiguration"><a href="#2-EnableAutoConfiguration" class="headerlink" title="2. @EnableAutoConfiguration"></a>2. @EnableAutoConfiguration</h3><p><strong>作用</strong>：开启 SpringBoot <strong>自动配置</strong>。<strong>功能</strong>：根据你引入的依赖（如 mysql、redis、mybatis）<strong>自动配好 Bean</strong>，不用手动写 XML。<strong>例子</strong>：你加了 spring-boot-starter-web → 自动配好 Tomcat + SpringMVC。<strong>一句话</strong>：让 SpringBoot “<strong>自动猜你需要什么，自动配好</strong>“。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@EnableAutoConfiguration</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">MyApplication</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span> &#123;</span><br><span class="line">        SpringApplication.run(MyApplication.class, args);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="3-Configuration"><a href="#3-Configuration" class="headerlink" title="3. @Configuration"></a>3. @Configuration</h3><p><strong>作用</strong>：标记一个类为 <strong>配置类</strong>。<strong>功能</strong>：替代以前的 XML 配置文件。里面可以写 @Bean 方法，手动注册 Bean。<strong>一句话</strong>：这是一个 <strong>Java 形式的配置文件</strong>。</p>
+<hr>
+<h3 id="4-ComponentScan"><a href="#4-ComponentScan" class="headerlink" title="4. @ComponentScan"></a>4. @ComponentScan</h3><p><strong>作用</strong>：<strong>组件扫描</strong>。<strong>功能</strong>：告诉 Spring 去哪个包下找 @Controller、@Service、@Component。<strong>默认规则</strong>：扫描<strong>启动类所在包及其子包</strong>。<strong>一句话</strong>：告诉 Spring “<strong>去这些包里找需要管理的类</strong>“。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@ComponentScan(basePackages = &quot;com.example&quot;)</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">MyApplication</span> &#123;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h2 id="二、Bean-注册注解（交给-Spring-管理）"><a href="#二、Bean-注册注解（交给-Spring-管理）" class="headerlink" title="二、Bean 注册注解（交给 Spring 管理）"></a>二、Bean 注册注解（交给 Spring 管理）</h2><p>被 Spring 创建管理的 Java 对象，就叫 Bean。</p>
+<h3 id="5-Component"><a href="#5-Component" class="headerlink" title="5. @Component"></a>5. @Component</h3><p><strong>作用</strong>：通用组件注解，把类交给 Spring 管理。<strong>适用</strong>：不属于三层架构的工具类、通用类。<strong>一句话</strong>：<strong>通用 Bean</strong>，Spring 会帮你创建对象。</p>
+<p>！！Spring 自动创建对象，用时直接 <code>@Autowired</code></p>
+<p>非 <strong>Controller（控制层）</strong>，非 <strong>Service（业务层）</strong>，非 <strong>Repository（数据库层）</strong></p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Component</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">StringUtil</span> &#123;</span><br><span class="line">    <span class="comment">//</span></span><br><span class="line">&#125;</span><br><span class="line"><span class="meta">@Service</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">UserService</span> &#123;</span><br><span class="line"></span><br><span class="line">    <span class="comment">// 直接注入通用工具 Bean</span></span><br><span class="line">    <span class="meta">@Autowired</span>     <span class="comment">//直接调用</span></span><br><span class="line">    <span class="keyword">private</span> StringUtil stringUtil;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">test</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="type">String</span> <span class="variable">name</span> <span class="operator">=</span> <span class="string">&quot;tom&quot;</span>;</span><br><span class="line">        <span class="type">String</span> <span class="variable">upperName</span> <span class="operator">=</span> stringUtil.firstToUpper(name);</span><br><span class="line">        System.out.println(upperName); <span class="comment">// 输出 Tom</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="6-Service"><a href="#6-Service" class="headerlink" title="6. @Service"></a>6. @Service</h3><p>作用：标记 业务逻辑层（Service）——在业务逻辑方面@Component 的分化</p>
+<p><strong>本质</strong>：@Component 的别名。<strong>用途</strong>：写业务逻辑、调用 DAO。<strong>一句话</strong>：<strong>这是业务类</strong>。</p>
+<hr>
+<h3 id="7-Repository"><a href="#7-Repository" class="headerlink" title="7. @Repository"></a>7. @Repository</h3><p><strong>作用</strong>：专门标记 <strong>数据访问层（DAO&#x2F;Mapper）</strong>——在数据访问方面@Component 的分化。<strong>功能</strong>：操作数据库。<strong>一句话</strong>：<strong>这是数据库操作类</strong>。</p>
+<p>数据访问组件（Data Access Component）通常是指在软件系统中负责数据访问和持久化的部分或模块。在典型的企业应用程序中，数据访问组件通常涉及与数据库交互、执行数据操作（如增删改查）、数据转换和持久化等任务。</p>
+<p>！Spring 还会对它做一点增强：</p>
+<p>自动把数据库底层异常（比如 SQLException）包装成 Spring 统一的 DataAccessException</p>
+<p>这样你在 Service 里捕获异常时，不用关心具体是 MySQL、Oracle 还是其他数据库报错，异常体系更统一。</p>
+<hr>
+<h3 id="8-Controller"><a href="#8-Controller" class="headerlink" title="8. @Controller"></a>8. @Controller</h3><p><strong>作用</strong>：标记 <strong>控制层</strong>，处理网页请求——在处理请求（控制层）方面@Component 的分化。<strong>返回</strong>：页面路径（视图）。</p>
+<p>！负责接收前端请求、调度 Service，返回</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Controller</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">MyController</span> &#123;</span><br><span class="line"></span><br><span class="line">    <span class="meta">@GetMapping(&quot;/test&quot;)</span></span><br><span class="line">    <span class="comment">//@ResponseBody 如果加这个，浏览器就只出现index纯文本</span></span><br><span class="line">    <span class="keyword">public</span> String <span class="title function_">test</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 返回的不是字符串，而是页面路径：</span></span><br><span class="line">        <span class="comment">// 比如去找 /templates/index.html</span></span><br><span class="line">        <span class="keyword">return</span> <span class="string">&quot;index&quot;</span>;<span class="comment">//直接刷新浏览器出现新界面（非纯文本界面），双引号内部的值必须和当前网页的名一致</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<p><code>@Controller</code> 里面就是用 <code>@GetMapping</code>（只接受get请求）、<code>@PostMapping</code>（只接受post请求）、<code>@RequestMapping</code>（get，post都能接收） 来接收请求的</p>
+<hr>
+<h3 id="9-RestController"><a href="#9-RestController" class="headerlink" title="9. @RestController"></a>9. @RestController</h3><p><strong>作用</strong>：REST 风格控制器，<strong>返回 JSON&#x2F;字符串</strong>。<strong>本质</strong>：@Controller + @ResponseBody。<strong>一句话</strong>：<strong>写接口，返回数据，不返回页面</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@RestController</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">MyRestController</span> &#123;</span><br><span class="line"></span><br><span class="line">    <span class="comment">// 1. 返回普通字符串</span></span><br><span class="line">    <span class="meta">@GetMapping(&quot;/hello&quot;)</span></span><br><span class="line">    <span class="keyword">public</span> String <span class="title function_">hello</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="keyword">return</span> <span class="string">&quot;Hello Spring Boot!&quot;</span>;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="comment">// 2. 返回对象 → 自动变成 JSON（除了下面的，其它都是json</span></span><br><span class="line">                              <span class="comment">//返回 String → 纯文本</span></span><br><span class="line">                                <span class="comment">//返回 void → 空响应</span></span><br><span class="line">                                <span class="comment">//返回文件、流等特殊类型 → 不是 JSON）</span></span><br><span class="line">    <span class="meta">@GetMapping(&quot;/user&quot;)</span></span><br><span class="line">    <span class="keyword">public</span> Map&lt;String, Object&gt; <span class="title function_">getUser</span><span class="params">()</span> &#123;</span><br><span class="line">        Map&lt;String, Object&gt; user = <span class="keyword">new</span> <span class="title class_">HashMap</span>&lt;&gt;();</span><br><span class="line">        user.put(<span class="string">&quot;id&quot;</span>, <span class="number">1</span>);</span><br><span class="line">        user.put(<span class="string">&quot;name&quot;</span>, <span class="string">&quot;张三&quot;</span>);</span><br><span class="line">        user.put(<span class="string">&quot;age&quot;</span>, <span class="number">20</span>);</span><br><span class="line">        <span class="keyword">return</span> user;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h2 id="三、请求映射注解（SpringMVC）"><a href="#三、请求映射注解（SpringMVC）" class="headerlink" title="三、请求映射注解（SpringMVC）"></a>三、请求映射注解（SpringMVC）</h2><p>只有加了 <code>@Controller</code>、<code>@RestController</code> 两个，才会扫描下面这些。</p>
+<h3 id="10-RequestMapping"><a href="#10-RequestMapping" class="headerlink" title="10. @RequestMapping"></a>10. @RequestMapping</h3><p><strong>作用</strong>：通用请求映射，可用于类或方法。<strong>支持</strong>：GET&#x2F;POST&#x2F;PUT&#x2F;DELETE。<strong>一句话</strong>：<strong>把 URL 绑定到方法</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Controller</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">MyController</span> &#123;</span><br><span class="line">    <span class="meta">@RequestMapping(&quot;/hello&quot;)</span></span><br><span class="line">    <span class="keyword">public</span> String <span class="title function_">sayHello</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="keyword">return</span> <span class="string">&quot;hello&quot;</span>;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="11-GetMapping"><a href="#11-GetMapping" class="headerlink" title="11. @GetMapping"></a>11. @GetMapping</h3><p><strong>作用</strong>：只处理 <strong>GET 请求</strong>（查询）。<strong>场景</strong>：查数据、获取列表、详情。<strong>一句话</strong>：<strong>查数据用 GET</strong>。</p>
+<hr>
+<h3 id="12-PostMapping"><a href="#12-PostMapping" class="headerlink" title="12. @PostMapping"></a>12. @PostMapping</h3><p><strong>作用</strong>：只处理 <strong>POST 请求</strong>（新增&#x2F;提交）。<strong>场景</strong>：登录、注册、提交表单。<strong>一句话</strong>：<strong>提交&#x2F;新增用 POST</strong>。</p>
+<hr>
+<h3 id="13-ResponseBody"><a href="#13-ResponseBody" class="headerlink" title="13. @ResponseBody"></a>13. @ResponseBody</h3><p><strong>作用</strong>：把返回值<strong>直接写入响应体</strong>，不跳转页面。（后端-&gt;前端）<strong>返回</strong>：JSON &#x2F; String。<strong>一句话</strong>：<strong>返回数据，不是页面</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Controller</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">TestController</span> &#123;</span><br><span class="line"></span><br><span class="line">    <span class="meta">@GetMapping(&quot;/str&quot;)</span>   <span class="comment">// 1. 地址：决定你访问 /str 才进这里</span></span><br><span class="line">    <span class="meta">@ResponseBody</span>         <span class="comment">// 2. 格式：决定返回字符串，不返回页面</span></span><br><span class="line">    <span class="keyword">public</span> String <span class="title function_">test</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="keyword">return</span> <span class="string">&quot;hello&quot;</span>;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="14-RequestBody"><a href="#14-RequestBody" class="headerlink" title="14. @RequestBody"></a>14. @RequestBody</h3><p><strong>作用</strong>：接收前端传来的 <strong>JSON 数据</strong>，自动转成 Java 对象。（前端-&gt;后端）<strong>场景</strong>：POST &#x2F; PUT 接口。<strong>一句话</strong>：<strong>接收 JSON → 转 Java 对象</strong>。</p>
+<p>前端传 JSON 给后端：</p>
+<figure class="highlight json"><table><tr><td class="code"><pre><span class="line"><span class="punctuation">&#123;</span></span><br><span class="line">  <span class="attr">&quot;id&quot;</span><span class="punctuation">:</span> <span class="number">1</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;name&quot;</span><span class="punctuation">:</span> <span class="string">&quot;张三&quot;</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;age&quot;</span><span class="punctuation">:</span> <span class="number">20</span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br></pre></td></tr></table></figure>
+
+<p>后端接口：</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@PostMapping(&quot;/user&quot;)</span></span><br><span class="line"><span class="keyword">public</span> String <span class="title function_">addUser</span><span class="params">(<span class="meta">@RequestBody</span> User user)</span> &#123;<span class="comment">//只能放在参数前面，把前端的 JSON 绑定到 &quot;某一个参数&quot; 上</span></span><br><span class="line">    <span class="comment">// 这里的 user 对象，就已经拿到前端传的所有数据了！</span></span><br><span class="line"></span><br><span class="line">    System.out.println(user.getId());   <span class="comment">// 1   //按 JavaBean 规范命名得到getId()</span></span><br><span class="line">    System.out.println(user.getName()); <span class="comment">// 张三</span></span><br><span class="line">    System.out.println(user.getAge());  <span class="comment">// 20</span></span><br><span class="line"></span><br><span class="line">    <span class="keyword">return</span> <span class="string">&quot;成功&quot;</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<p>下面两个是从网址里拿参数。</p>
+<h3 id="15-PathVariable"><a href="#15-PathVariable" class="headerlink" title="15. @PathVariable"></a>15. @PathVariable</h3><p><strong>作用</strong>：获取 <strong>URL 路径中的参数</strong>。例子：&#x2F;user&#x2F;1001 → 拿到 1001。<strong>一句话</strong>：<strong>取 URL 路径里的值</strong>。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">/user/1001</span><br></pre></td></tr></table></figure>
+
+<p>写法：</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@GetMapping(&quot;/user/&#123;id&#125;&quot;)</span></span><br><span class="line"><span class="keyword">public</span> String <span class="title function_">getUser</span><span class="params">(<span class="meta">@PathVariable</span> Integer id)</span> &#123;</span><br><span class="line">    <span class="comment">// id = 1001</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="16-RequestParam"><a href="#16-RequestParam" class="headerlink" title="16. @RequestParam"></a>16. @RequestParam</h3><p><strong>作用</strong>：获取 <strong>? 后面的参数</strong>。例子：&#x2F;user?name&#x3D;张三 → 拿到 name。<strong>一句话</strong>：<strong>取 URL ? 后面的参数</strong>。</p>
+<p>访问 <code>http://localhost:8080/users?username=zhangsan</code></p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@RestController</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">MyRestController</span> &#123;</span><br><span class="line">    <span class="meta">@GetMapping(&quot;/users&quot;)</span></span><br><span class="line">    <span class="keyword">public</span> ResponseEntity&lt;User&gt; <span class="title function_">getUserByName</span><span class="params">(<span class="meta">@RequestParam</span> String username)</span> &#123;</span><br><span class="line">        <span class="comment">// 根据用户名查询用户信息 username必须和网址匹配</span></span><br><span class="line">        <span class="type">User</span> <span class="variable">user</span> <span class="operator">=</span> userService.getUserByUsername(username);</span><br><span class="line">        <span class="comment">//username-&gt;zhangsan</span></span><br><span class="line">        <span class="keyword">return</span> ResponseEntity.ok(user);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h2 id="四、数据访问（JPA）"><a href="#四、数据访问（JPA）" class="headerlink" title="四、数据访问（JPA）"></a>四、数据访问（JPA）</h2><h3 id="17-Entity"><a href="#17-Entity" class="headerlink" title="17. @Entity"></a>17. @Entity</h3><p><strong>作用</strong>：标记 <strong>实体类</strong>，对应数据库表。<strong>一句话</strong>：<strong>这个类对应数据库一张表</strong>。</p>
+<p>标记的类要和数据库表一一对应：</p>
+<ul>
+<li>类名 → 表名</li>
+<li>字段 → 列名</li>
+<li>对象 → 一行数据</li>
+</ul>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Entity</span>  <span class="comment">// 👈 告诉Spring：这是实体 = 对应数据库表</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">User</span> &#123;</span><br><span class="line"></span><br><span class="line">    <span class="meta">@Id</span>  <span class="comment">// 主键</span></span><br><span class="line">    <span class="meta">@GeneratedValue(strategy = GenerationType.IDENTITY)</span><span class="comment">//自动递增</span></span><br><span class="line">    <span class="keyword">private</span> Long id;    <span class="comment">// 对应表的 id 列</span></span><br><span class="line"></span><br><span class="line">    <span class="keyword">private</span> String name;  <span class="comment">// 对应表的 name 列</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="18-Table-name-“users”"><a href="#18-Table-name-“users”" class="headerlink" title="18. @Table(name &#x3D; “users”)"></a>18. @Table(name &#x3D; “users”)</h3><p><strong>作用</strong>：指定实体类映射的<strong>表名</strong>。不写默认用类名。<strong>一句话</strong>：<strong>指定数据库表名</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Entity</span></span><br><span class="line"><span class="meta">@Table(name = &quot;users&quot;)</span><span class="comment">//表名和类名不同用table指定</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">User</span> &#123;</span><br><span class="line">    <span class="comment">// fields and methods</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h2 id="五、常用-Bean-注解"><a href="#五、常用-Bean-注解" class="headerlink" title="五、常用 Bean 注解"></a>五、常用 Bean 注解</h2><h3 id="19-Value"><a href="#19-Value" class="headerlink" title="19. @Value"></a>19. @Value</h3><p><strong>作用</strong>：从 application.yml 读取配置。例子：@Value(“${server.port}”)。<strong>一句话</strong>：<strong>读取配置文件里的值</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Value(&quot;$&#123;配置文件里的key&#125;&quot;)</span></span><br><span class="line"><span class="keyword">private</span> 变量类型 变量名;<span class="comment">//将该值赋给该变量</span></span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="20-Autowired"><a href="#20-Autowired" class="headerlink" title="20. @Autowired"></a>20. @Autowired</h3><p><strong>作用</strong>：<strong>自动注入 Bean</strong>。不用 new 对象，Spring 直接给你。<strong>一句话</strong>：<strong>自动帮我注入对象</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="type">UserService</span> <span class="variable">userService</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">UserService</span>();<span class="comment">//不用写了，spring直接创建</span></span><br><span class="line"><span class="meta">@Autowired</span></span><br><span class="line"><span class="keyword">private</span> UserService userService;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="21-Bean"><a href="#21-Bean" class="headerlink" title="21. @Bean"></a>21. @Bean</h3><p>在方法上加上@Bean，Spring 会将返回的对象放入容器内管理，其它地方直接用@Autowired 取返回值。</p>
+<p><strong>作用</strong>：手动把方法返回的对象<strong>注册为 Spring Bean</strong>。写在 @Configuration 类里。<strong>一句话</strong>：<strong>手动注册一个 Bean</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Configuration</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">MyConfig</span> &#123;</span><br><span class="line"></span><br><span class="line">    <span class="meta">@Bean</span></span><br><span class="line">    <span class="keyword">public</span> User <span class="title function_">user</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="type">User</span> <span class="variable">user</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">User</span>();</span><br><span class="line">        user.setName(<span class="string">&quot;手动创建的Bean&quot;</span>);</span><br><span class="line">        <span class="keyword">return</span> user;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"><span class="meta">@Autowired</span></span><br><span class="line"><span class="keyword">private</span> User user;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="22-Conditional"><a href="#22-Conditional" class="headerlink" title="22. @Conditional"></a>22. @Conditional</h3><p><strong>作用</strong>：<strong>按条件创建 Bean</strong>。</p>
+<p>满足某个条件，这个 Bean 才生效、才创建；不满足，Spring 就当它不存在。</p>
+<p><strong>一句话</strong>：<strong>满足条件才创建 Bean</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Bean</span></span><br><span class="line"><span class="meta">@Conditional(MyCondition.class)</span><span class="comment">//MyCondition判断结果为true才生成Bean</span></span><br><span class="line"><span class="keyword">public</span> User <span class="title function_">user</span><span class="params">()</span> &#123;</span><br><span class="line">    <span class="keyword">return</span> <span class="keyword">new</span> <span class="title class_">User</span>();</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="23-Primary"><a href="#23-Primary" class="headerlink" title="23. @Primary"></a>23. @Primary</h3><p><strong>作用</strong>：多个实现类时，<strong>优先使用这个 Bean</strong>。<strong>一句话</strong>：<strong>优先选我</strong>。</p>
+<p>eg. 有两个类都实现了同一个接口，Spring 不知道该注入哪个，会报错，你给其中一个加上 <code>@Primary</code>，Spring 就优先用这个，不纠结了。</p>
+<hr>
+<h3 id="24-Qualifier"><a href="#24-Qualifier" class="headerlink" title="24. @Qualifier"></a>24. @Qualifier</h3><p><strong>作用</strong>：指定注入 <strong>具体的哪一个 Bean</strong>。配合 @Autowired 使用。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Autowired</span></span><br><span class="line"><span class="meta">@Qualifier(&quot;userServiceImplA&quot;)</span><span class="comment">//指定userServiceImplA 的bean</span></span><br><span class="line"><span class="keyword">private</span> UserService userService;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="25-Lazy"><a href="#25-Lazy" class="headerlink" title="25. @Lazy"></a>25. @Lazy</h3><p><strong>作用</strong>：<strong>懒加载</strong>，使用时才创建对象。<strong>一句话</strong>：<strong>用到我时再创建</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Service</span></span><br><span class="line"><span class="meta">@Lazy</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">LazyService</span> &#123;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="26-Scope"><a href="#26-Scope" class="headerlink" title="26. @Scope"></a>26. @Scope</h3><p><strong>作用</strong>：设置 Bean 作用域。</p>
+<ul>
+<li>singleton（默认，单例）–整个项目只创建一个</li>
+<li>prototype（多例）–每次使用都创建一个新对象</li>
+<li>request &#x2F; session—一次请求，一个对象&#x2F;一个会话，一个对象</li>
+</ul>
+<p><strong>一句话</strong>：<strong>设置 Bean 是单例还是多例</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="meta">@Service</span></span><br><span class="line"><span class="meta">@Scope(&quot;prototype&quot;)</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">PrototypeService</span> &#123;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h2 id="六、Lombok-注解（简化代码）"><a href="#六、Lombok-注解（简化代码）" class="headerlink" title="六、Lombok 注解（简化代码）"></a>六、Lombok 注解（简化代码）</h2><h3 id="1-Data"><a href="#1-Data" class="headerlink" title="1. @Data"></a>1. @Data</h3><p>集成了 <code>@ToString</code>、<code>@EqualsAndHashCode</code>、<code>@Getter</code>、<code>@Setter</code> 和 <code>@RequiredArgsConstructor</code> 的功能。</p>
+<p><strong>最强 Lombok 注解</strong>，自动生成：</p>
+<ul>
+<li>getter &#x2F; setter</li>
+<li>toString()</li>
+<li>equals() &#x2F; hashCode()</li>
+<li>无参构造</li>
+</ul>
+<p><strong>一句话</strong>：<strong>一个顶 5 个，不用写 getter&#x2F;setter</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> lombok.Data;</span><br><span class="line"></span><br><span class="line"><span class="meta">@Data</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">User</span> &#123;</span><br><span class="line">    <span class="keyword">private</span> Long id;</span><br><span class="line">    <span class="keyword">private</span> String username;</span><br><span class="line">    <span class="keyword">private</span> String email;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="2-AllArgsConstructor"><a href="#2-AllArgsConstructor" class="headerlink" title="2. @AllArgsConstructor"></a>2. @AllArgsConstructor</h3><p>作用：自动生成包含所有字段的构造方法（全参构造方法）</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> lombok.AllArgsConstructor;</span><br><span class="line"><span class="keyword">import</span> lombok.Data;</span><br><span class="line"><span class="meta">@Data</span></span><br><span class="line"><span class="meta">@AllArgsConstructor</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">User</span> &#123;</span><br><span class="line">    <span class="keyword">private</span> Long id;</span><br><span class="line">    <span class="keyword">private</span> String username;</span><br><span class="line">    <span class="keyword">private</span> String email;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<p>编译时，Lombok 会自动生成如下构造方法：</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="title function_">User</span><span class="params">(Long id, String username, String email)</span> &#123;</span><br><span class="line">    <span class="built_in">this</span>.id = id;</span><br><span class="line">    <span class="built_in">this</span>.username = username;</span><br><span class="line">    <span class="built_in">this</span>.email = email;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h3 id="3-NoArgsConstructor"><a href="#3-NoArgsConstructor" class="headerlink" title="3. @NoArgsConstructor"></a>3. @NoArgsConstructor</h3><p><strong>作用</strong>：生成<strong>无参构造方法</strong>。</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> lombok.AllArgsConstructor;</span><br><span class="line"><span class="keyword">import</span> lombok.Data;</span><br><span class="line"><span class="meta">@Data</span></span><br><span class="line"><span class="meta">@NoArgsConstructor</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">User</span> &#123;</span><br><span class="line">    <span class="keyword">private</span> Long id;</span><br><span class="line">    <span class="keyword">private</span> String username;</span><br><span class="line">    <span class="keyword">private</span> String email;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<p>编译时，Lombok 会自动生成如下构造方法：</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="title function_">User</span><span class="params">()</span> &#123;</span><br><span class="line">    <span class="comment">//空构造方法</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+]]></content>
+      <categories>
+        <category>教程</category>
+      </categories>
+      <tags>
+        <tag>java</tag>
+        <tag>spring boot</tag>
+        <tag>注解</tag>
+      </tags>
+  </entry>
+</search>
